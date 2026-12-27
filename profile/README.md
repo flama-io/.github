@@ -1,9 +1,9 @@
-# Flama
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/flama-io/flama/main/assets/logo-dark.svg">
-  <img src="https://raw.githubusercontent.com/flama-io/flama/main/assets/logo-light.svg" alt="Flama" width="236">
-</picture>
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/flama-io/flama/main/assets/logo-dark.svg">
+    <img src="https://raw.githubusercontent.com/flama-io/flama/main/assets/logo-light.svg" alt="Flama" width="236">
+  </picture>
+</h1>
 
 Find out if a dependency upgrade breaks your project before you merge it.
 
